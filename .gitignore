@@ -1,0 +1,4 @@
+/lib
+/shard.lock
+/.shards
+*.dwarf

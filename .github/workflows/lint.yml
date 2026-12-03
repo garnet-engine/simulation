@@ -1,0 +1,19 @@
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  ameba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: crystal-lang/install-crystal@v1
+        with:
+          crystal: "1.19.1"
+      - run: |
+          curl -sSL https://github.com/crystal-ameba/ameba/archive/refs/tags/v1.7.0.tar.gz | tar -xz
+          cd ameba-1.7.0 && shards build --release
+          ./bin/ameba ..

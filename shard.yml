@@ -1,0 +1,19 @@
+name: garnet-simulation
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: XPBD cloth simulation and 3D Voronoi rigid-body fracture/destruction for Garnet
+
+dependencies:
+  garnet-math:
+    github: garnet-engine/math
+    branch: main
+  garnet-ecs:
+    github: garnet-engine/ecs
+    branch: main
+  garnet-graphics:
+    github: garnet-engine/graphics
+    branch: main
+  garnet-jobs:
+    github: garnet-engine/jobs
+    branch: main
